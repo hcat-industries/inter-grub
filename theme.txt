@@ -1,0 +1,53 @@
+# InterOS GRUB theme
+# Background: the InterOS red "INTER" picture.
+
+title-text: ""
+desktop-image: "background.jpg"
+desktop-color: "#8b0000"
+
+terminal-font: "DejaVu Sans Mono Regular 14"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ boot_menu {
+  left = 55%
+  top = 50%
+  width = 40%
+  height = 35%
+  item_font = "DejaVu Sans Regular 16"
+  item_color = "#ffffff"
+  selected_item_color = "#ffffff"
+  item_height = 32
+  item_padding = 8
+  item_spacing = 4
+  item_icon_space = 12
+  icon_width = 32
+  icon_height = 32
+  selected_item_pixmap_style = "select_*.png"
+}
+
++ label {
+  left = 5%
+  top = 88%
+  width = 90%
+  height = 20
+  align = "center"
+  text = "Use the arrow keys to navigate, Enter to select"
+  color = "#ffffff"
+  font = "DejaVu Sans Regular 12"
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 5%
+  top = 94%
+  width = 90%
+  height = 8
+  show_text = false
+  fg_color = "#ffffff"
+  bg_color = "#400000"
+  border_color = "#ffffff"
+}
